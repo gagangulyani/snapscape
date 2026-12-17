@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:"><!-- stops the tracker's usage pings to Google --><title>Snapscape</title><link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#0b0b0d;overflow:hidden;color:#f3efe6;font:18px/1.5 ui-serif,Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#start{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;background:#0b0b0d;padding:24px}
+#start p{margin:0;max-width:34em}
+button{font:inherit;padding:12px 26px;border:0;border-radius:4px;background:#f3efe6;color:#0b0b0d;cursor:pointer}
+button.quiet{background:none;color:inherit;box-shadow:inset 0 0 0 1px #f3efe6}
+button:focus-visible{outline:3px solid #8fc7ff;outline-offset:3px}
+#hint,#readout{position:fixed;left:0;right:0;bottom:28px;text-align:center;text-shadow:0 1px 8px #000;transition:opacity .6s;pointer-events:none}
+#readout{right:auto;left:16px;bottom:12px;font:13px/1.6 ui-monospace,monospace;text-align:left}
+#readout b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#555;margin-right:7px}#readout b.on{background:#7dff9a}
+</style></head><body>
+<canvas id="c"></canvas><canvas id="glow"></canvas><div id="hint">Snap your fingers, or swipe an open hand across</div>
+<div id="readout" hidden><b id="d1"></b>fingers ready <span id="n1"></span><br><b id="d2"></b>click heard <span id="n2"></span><br><b id="d3"></b>swipe</div>
+<div id="start"><p>Sit where the camera sees your head and one raised hand. The microphone listens for the snap. Nothing is recorded or sent anywhere.</p><p>Four sample pictures are ready. You can also drop your own anywhere on this page.</p>
+<button id="go">Start</button><button id="pick" class="quiet">Choose your own pictures</button><input id="files" type="file" accept="image/*" multiple hidden><p id="msg"></p></div>
+<video id="v" playsinline muted hidden></video>
+<script type="module" src="./app.js"></script></body></html>
