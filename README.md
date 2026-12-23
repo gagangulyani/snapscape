@@ -2,6 +2,10 @@
 
 > Snap your fingers. Be somewhere else.
 
+[![Snapscape demo: snapping to move between holiday scenes](media/demo.gif)](media/demo.mp4)
+
+[Watch the 17-second demo with sound](media/demo.mp4)
+
 A browser toy that shows off your pictures by putting you inside them. Your
 webcam is a mirror. Snap, and a shockwave spreads from your hand, leaving you
 standing in one of your photos.
@@ -62,8 +66,8 @@ The settings for all of this are at the top of `app.js`.
 
 ## Status
 
-An experiment. Gesture detection was tested with scripted hand movements and
-generated clicks, and has not been tuned on many real hands, rooms or
+An experiment. The demo shows real snaps and swipes working for one person in
+one room. Gesture detection has not been tuned across many hands, rooms or
 microphones. If snaps are missed, press D to see which half is not registering.
 
 ## Credits
